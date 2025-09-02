@@ -1,0 +1,74 @@
+{
+  "games": [
+    {
+      "id": 1,
+      "title": "The Legend of Zelda: Ocarina of Time",
+      "description": "An epic action-adventure game where Link sets out to stop Ganondorf from taking over Hyrule.",
+      "isFavorite": true,
+      "imgUrl": "https://tse4.mm.bing.net/th/id/OIP.RKEWYwKbCUlyAh53_c84lAHaFK?pid=Api&P=0&h=180"
+    },
+    {
+      "id": 2,
+      "title": "Super Mario 64",
+      "description": "A groundbreaking 3D platformer where Mario explores Peach's Castle to rescue her from Bowser.",
+      "isFavorite": true,
+      "imgUrl": "https://tse3.mm.bing.net/th/id/OIP.zpnlNTEq4Vp8OUHtb5SLZQHaFJ?pid=Api&P=0&h=180"
+    },
+    {
+      "id": 3,
+      "title": "Mario Kart 64",
+      "description": "Kart racing with iconic Nintendo characters across fun and chaotic tracks.",
+      "isFavorite": false,
+      "imgUrl": "https://www.mobygames.com/images/covers/l/10382-mario-kart-64-nintendo-64-front-cover.jpg"
+    },
+    {
+      "id": 4,
+      "title": "GoldenEye 007",
+      "description": "A first-person shooter based on the James Bond film, known for its legendary multiplayer mode.",
+      "isFavorite": true,
+      "imgUrl": "https://www.mobygames.com/images/covers/l/6129-goldeneye-007-nintendo-64-front-cover.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Donkey Kong 64",
+      "description": "A 3D platformer starring Donkey Kong and friends as they try to stop King K. Rool.",
+      "isFavorite": false,
+      "imgUrl": "https://upload.wikimedia.org/wikipedia/en/a/ae/DonkeyKong64CoverArt.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Star Fox 64",
+      "description": "A space combat game where Fox McCloud leads the Star Fox team against Andross.",
+      "isFavorite": false,
+      "imgUrl": "https://www.lukiegames.com/assets/images/N64/n64_star_fox_64_p_dtqaby.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Banjo-Kazooie",
+      "description": "A colorful 3D platformer where Banjo and his bird companion Kazooie set out to rescue Banjo’s sister.",
+      "isFavorite": true,
+      "imgUrl": "https://tse3.mm.bing.net/th/id/OIP.vaU1yhOjhxFfYUZQxqavWQHaFa?pid=Api&P=0&h=180"
+    },
+    {
+      "id": 8,
+      "title": "Pokémon Stadium",
+      "description": "A battle-focused Pokémon game featuring 3D graphics and mini-games.",
+      "isFavorite": false,
+      "imgUrl": "https://tse1.mm.bing.net/th/id/OIP.32jxCwUMNkSNgp74S9gRqwAAAA?pid=Api&P=0&h=180"
+    },
+    {
+      "id": 9,
+      "title": "Paper Mario",
+      "description": "A charming RPG with a paper-inspired art style and turn-based combat.",
+      "isFavorite": false,
+      "imgUrl": "https://mario.wiki.gallery/images/thumb/7/74/Paper_Mario_64_box.png/1200px-Paper_Mario_64_box.png"
+    },
+    {
+      "id": 10,
+      "title": "Kirby 64: The Crystal Shards",
+      "description": "A 2.5D platformer where Kirby collects crystal shards to stop Dark Matter.",
+      "isFavorite": false,
+      "imgUrl": "http://www.mobygames.com/images/covers/l/55444-kirby-64-the-crystal-shards-nintendo-64-front-cover.jpg"
+    }
+  ]
+}
